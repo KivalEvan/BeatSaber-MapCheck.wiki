@@ -9,6 +9,7 @@ To get started, upload the map to the input given on the top page. Alternatively
 I recommend uploading the local zip file as it is more reliable.<br>
 Do not upload to BeatSaver or anywhere public for the sole purpose only to use this tool!
 
+***
 ### Tools
 #### Effective BPM (swing) Threshold
 By definition from [ScoreSaber Ranking Criteria](https://scoresaber.com/criteria), the speed in which one hand is making a 1/2 precision movement relative to the BPM.<br>
@@ -34,5 +35,6 @@ For dot note, it will attempt to predict direction given previously known direct
 #### Vision block
 Works similarly like MM vision block check.
 
+***
 ### Stats
 statsman
