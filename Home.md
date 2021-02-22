@@ -1,6 +1,7 @@
 # Beat Saber Map Check Wiki
 ## Introduction
-Beat Saber Map Check is a tool & statistic for Beat Saber beatmap for an extensive overview of the map and to identify mapping error. It is made to minimise error before modding & release.  
+Beat Saber Map Check is a tool & statistic for Beat Saber beatmap for an extensive overview of the map and to identify mapping error. It is aimed to minimise error before modding & release.  
+  
 For more information regarding mapping, visit [BSMG Wiki Mapping](https://bsmg.wiki/mapping/) and [ScoreSaber Ranking Criteria](https://scoresaber.com/criteria).
 
 ## How To Use
@@ -9,35 +10,57 @@ To get started, upload the map to the input given on the top page. Alternatively
   
 I recommend uploading the zip file from local as it is more reliable.  
 Do not upload to BeatSaver or anywhere public for the sole purpose only to use this tool!
-
-***
-### Tools
-#### Effective BPM (swing) Threshold
+  
+## Tools
+### Effective BPM (swing) Threshold
 By definition from [ScoreSaber Ranking Criteria](https://scoresaber.com/criteria), the speed in which one hand is making a 1/2 precision movement relative to the BPM.  
 The effective BPM is defined as the distance from the last note to the next note of the same colour.  
 The effective BPM (swing) is defined as the distance from the last swing to the next swing of the same colour.
 
-#### Acceptable Beat Precision
+### Acceptable Beat Precision
 Validate note beat precision, useful to spot drifted timing that is otherwise unspottable.  
 **Note:** this may be fine for the map that contains plenty of high precision placement (such as vocal timing).
 
-#### Hitbox Staircase
-staircase, hard to explain  
-need image here
+### Hitbox Staircase
+Hitbox issue where the note is in the follow-through path of an opposite colour note with no sufficient time to clear swing; does not count same snap.  
+  
+Example:  
+![Hitbox Staircase 1](https://user-images.githubusercontent.com/5645391/108734632-9f07be00-756a-11eb-9ab4-e8109c281641.jpg)
+![Hitbox Staircase 2](https://user-images.githubusercontent.com/5645391/108734638-a038eb00-756a-11eb-97d2-cd4f5f3243b3.jpg)
 
-#### Shrado Angle
-tough to hit/score angle  
-need image here
+### Shrado Angle
+As requested by Shrado, look for this specific angle.  
+  
+Example:  
+![Shrado Angle](https://user-images.githubusercontent.com/5645391/108734665-a5963580-756a-11eb-8ea4-8f72ffa36173.jpg)
 
-#### Double-directional
+### Double-directional
 Works similarly like MM double-directional check.  
 For dot note, it will attempt to predict direction given previously known direction (only flips direction).
 
-#### Vision block
+### Vision block
 Works similarly like MM vision block check.
 
-***
-### Stats
+## Stats
 statsman
+### General
+NJS/Offset  
+HJD  
+JD  
+Reaction Time  
+SPS  
+NPS  
+Effective BPM  
+### Notes
+Note  
+Bomb  
+Note Placement  
+### Obstacles
+Interactive  
+Crouch  
+### Events
+Lighting  
+Chroma  
+Rotation  
   
 ![0-end remop](https://user-images.githubusercontent.com/5645391/108732464-8f877580-7568-11eb-84f4-278ce96a3f99.png)
