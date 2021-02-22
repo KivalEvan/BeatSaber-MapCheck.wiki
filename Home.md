@@ -19,19 +19,19 @@ The effective BPM is defined as the distance from the last note to the next note
 The effective BPM (swing) is defined as the distance from the last swing to the next swing of the same colour.
 
 #### Acceptable beat precision
-Validate note beat precision, useful to spot drifted timing that is otherwise unspottable.
+Validate note beat precision, useful to spot drifted timing that is otherwise unspottable.<br>
 Note: this may be fine for the map that contains plenty of high precision placement (such as vocal timing).
 
 #### Hitbox Staircase
-staircase, hard to explain
+staircase, hard to explain<br>
 need image here
 
 #### Shrado Angle
-tough to hit/score angle
+tough to hit/score angle<br>
 need image here
 
 #### Double-directional
-Works similarly like MM double-directional check.
+Works similarly like MM double-directional check.<br>
 For dot note, it will attempt to predict direction given previously known direction (although it's only flipped direction).
 
 #### Vision block
