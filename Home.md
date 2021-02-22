@@ -10,15 +10,12 @@ I recommend uploading the local zip file as it is more reliable.<br>
 Do not upload to BeatSaver or anywhere public for the sole purpose only to use this tool!
 
 ### Tools
-#### Characteristic & Difficulty select
-This should be self-explanatory.
-
 #### Effective BPM (swing) Threshold
-By definition from Ranking Criteria, the speed in which one hand is making a 1/2 precision movement relative to the BPM.<br>
+By definition from [ScoreSaber Ranking Criteria](https://scoresaber.com/criteria), the speed in which one hand is making a 1/2 precision movement relative to the BPM.<br>
 The effective BPM is defined as the distance from the last note to the next note of the same colour.<br>
 The effective BPM (swing) is defined as the distance from the last swing to the next swing of the same colour.
 
-#### Acceptable beat precision
+#### Acceptable Beat Precision
 Validate note beat precision, useful to spot drifted timing that is otherwise unspottable.<br>
 Note: this may be fine for the map that contains plenty of high precision placement (such as vocal timing).
 
