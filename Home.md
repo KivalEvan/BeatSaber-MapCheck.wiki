@@ -1,2 +1,2 @@
-# Beat Saber Map Check wiki
+# Beat Saber Map Check Wiki
 absolutely nothing
