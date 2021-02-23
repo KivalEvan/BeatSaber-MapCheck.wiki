@@ -5,6 +5,9 @@ Beat Saber Map Check is a tool & statistic for Beat Saber beatmap as an extensiv
 For more information regarding mapping, visit [BSMG Wiki Mapping](https://bsmg.wiki/mapping/) and [ScoreSaber Ranking Criteria](https://scoresaber.com/criteria).
 
 ## How To Use
+### Launching The App
+As this is a web-based application, you can visit the [github.io page](https://kivalevan.github.io/BeatSaber-MapCheck/) OR download the source file and run `index.html` locally on any supported browser.  
+  
 ### Uploading Map
 To get started, upload the map using the input given on the top page. Alternatively, enter the map zip link or BeatSaver ID in the respective field to download the map.  
   
@@ -14,7 +17,7 @@ Do not upload the zip file to BeatSaver or anywhere public for the sole purpose 
 ### Using Tools
 Once the map is loaded, the tool is then available to be used which is located inside a collapsible menu. For a typical case scenario, the default settings work for most maps but it is recommended to change or enable any of the variables to fit the need.  
   
-To apply changes for an updated output, click on any of the apply changes buttons.
+To apply changes to update output, click on any of the apply changes buttons.
 
 ## Tools
 ### Effective BPM (swing) Threshold
@@ -27,7 +30,7 @@ Validate note beat precision, useful to spot drifted timing that is otherwise un
 **Note:** this may be fine for the map that contains plenty of high precision placement (such as vocal timing).
 
 ### Hitbox Staircase
-Hitbox issue where the note is in the follow-through path of an opposite colour note with no sufficient time to clear swing; does not count same snap.  
+Hitbox issue where the note is in the follow-through path of an opposite colour note with no sufficient time to clear swing (at least 15ms or 100BPM 1/4 beat precision); does not count for same snap.  
   
 Example:  
 ![Hitbox Staircase 1](https://user-images.githubusercontent.com/5645391/108734632-9f07be00-756a-11eb-9ab4-e8109c281641.jpg)
