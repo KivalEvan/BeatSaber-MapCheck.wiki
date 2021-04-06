@@ -7,6 +7,12 @@ For more information regarding mapping, visit [BSMG Wiki Mapping](https://bsmg.w
 ## How To Use
 ### Launching The App
 As this is a web-based application, you can visit the [github.io page](https://kivalevan.github.io/BeatSaber-MapCheck/) OR download the source file and run `index.html` locally on any supported browser.  
+
+#### Option Parameter
+Insert `?` at the end of URL and add following parameter, to add another parameter simply insert `&` after another.  
+`noaudio=true` - disable audio loading to speed up process  
+`id=<beatsaver_id>` - download from BeatSaver  
+`url=<link>` - download from URL  
   
 ### Uploading Map
 To get started, upload the map using the input given on the top page. Alternatively, enter the map zip link or BeatSaver ID in the respective field to download the map.  
@@ -21,7 +27,7 @@ To apply changes to update output, click on any of the apply changes buttons.
 
 ## Tools
 ### Effective BPM (swing) Threshold
-By definition from [ScoreSaber Ranking Criteria](https://scoresaber.com/criteria), the speed in which one hand is making a 1/2 precision movement relative to the BPM.  
+By definition from [ScoreSaber Ranking Criteria](https://scoresaber.com/criteria), the speed at which one hand is making a 1/2 precision movement relative to the BPM.  
 The effective BPM is defined as the distance from the last note to the next note of the same colour.  
 The effective BPM (swing) is defined as the distance from the last swing to the next swing of the same colour.
 
@@ -29,8 +35,11 @@ The effective BPM (swing) is defined as the distance from the last swing to the 
 Validate note beat precision, useful to spot drifted timing that is otherwise unspottable.  
 **Note:** this may be fine for the map that contains plenty of high precision placement (such as vocal timing).
 
+### Slow Slider
+Simply put, look for a slider that has a considerably slow swing, higher min speed allow for a slower swing.
+
 ### Hitbox Staircase
-Hitbox issue where the note is in the follow-through path of an opposite colour note with no sufficient time to clear swing (at least 15ms or 100BPM 1/4 beat precision); does not count for same snap.  
+Hitbox issue where the note is in the follow-through path of an opposite colour note with no sufficient time to clear swing (at least 15ms or 100BPM 1/4 beat precision); does not count for the same snap.  
   
 Example:  
 ![Hitbox Staircase 1](https://user-images.githubusercontent.com/5645391/108734632-9f07be00-756a-11eb-9ab4-e8109c281641.jpg)
@@ -48,6 +57,16 @@ For dot note, it will attempt to predict direction given previously known direct
 
 ### Vision block
 Works similarly like MM vision block check.
+#### Diff Specific
+Based on difficulty HJD and opinionated time value, uses HJD if it's lower than said value.
+* `Expert+` : 100ms - 500ms
+* `Expert` : 100ms - 625ms
+* `Hard` : 80ms - 750ms
+* `Normal` : 50ms - 1000ms
+* `Easy` : 25ms - 1200ms
+
+#### Time Specific
+Based on manually set min and max time.
 
 ## Stats
 im a statsman  
