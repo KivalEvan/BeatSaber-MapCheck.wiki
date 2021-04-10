@@ -72,6 +72,15 @@ Based on difficulty HJD and opinionated time value, uses HJD if it's lower than 
 #### Time Specific
 Based on manually set min and max time.  
 
+### Others
+#### Jump distance
+Jump distance check is calculated with the following equation:  
+High: `18 * (1/1.07)^x + 18`  
+Low: `-(18 / (x + 1)) + 18`  
+where x = NJS  
+  
+I'm open to feedback to change for more sensible equations.  
+
 ## Stats
 im a statsman  
 ### General
