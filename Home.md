@@ -13,6 +13,7 @@ Insert `?` at the end of URL and add following parameter, to add another paramet
 * `id=<beatsaver_id>` : download from BeatSaver  
 * `url=<link>` : download from URL  
 * `tools=true` : automatically opens up tools on startup
+* `noimage=true` : disable image loading to speed up process  
 * `noaudio=true` : disable audio loading to speed up process  
 * `nostats=true` : disable stats if that somehow bothers you  
   
@@ -37,9 +38,6 @@ The effective BPM (swing) is defined as the distance from the last swing to the 
 Validate note beat precision, useful to spot drifted timing that is otherwise unspottable.  
 **Note:** this may be fine for the map that contains plenty of high precision placement (such as vocal timing).  
 
-### Slow Slider
-Simply put, look for a slider that has a considerably slow swing, higher min speed allow for a slower swing.  
-
 ### Hitbox Staircase
 Hitbox issue where the note is in the follow-through path of an opposite colour note with no sufficient time to clear swing (at least 15ms or 100BPM 1/4 beat precision); does not count for the same snap.  
   
@@ -47,11 +45,20 @@ Example:
 ![Hitbox Staircase 1](https://user-images.githubusercontent.com/5645391/108734632-9f07be00-756a-11eb-9ab4-e8109c281641.jpg)
 ![Hitbox Staircase 2](https://user-images.githubusercontent.com/5645391/108734638-a038eb00-756a-11eb-97d2-cd4f5f3243b3.jpg)
 
+### Slow Slider
+Simply put, look for a slider that has a considerably slow swing, higher min speed allow for a slower swing.  
+
+### Inline Sharp Angle
+Look for any inline note that contains big rotation changes from the previous cut direction.  
+
 ### Shrado Angle
 As requested by Shrado, look for this specific angle.  
   
 Example:  
 ![Shrado Angle](https://user-images.githubusercontent.com/5645391/108734665-a5963580-756a-11eb-8ea4-8f72ffa36173.jpg)
+
+### Speed Pause
+Look for pauses in the stream of notes. Need image  
 
 ### Double-directional
 Works similarly like MM double-directional check.  
@@ -88,9 +95,11 @@ NJS/Offset
 HJD  
 JD  
 Reaction Time  
-SPS  
-NPS  
+Max Score  
 Effective BPM  
+Slider Speed  
+NPS  
+SPS  
 ### Notes
 Note  
 Bomb  
