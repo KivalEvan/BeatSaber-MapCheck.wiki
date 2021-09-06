@@ -10,12 +10,8 @@ As this is a web-based application, you can visit the [github.io page](https://k
 
 #### Option Parameter
 Insert `?` at the end of URL and add following parameter, to add another parameter simply insert `&` after another.  
-* `id=<beatsaver_id>` : download from BeatSaver  
-* `url=<link>` : download from URL  
-* `tools=true` : automatically opens up tools on startup
-* `noimage=true` : disable image loading to speed up process  
-* `noaudio=true` : disable audio loading to speed up process  
-* `nostats=true` : disable stats if that somehow bothers you  
+* `id=<beatsaver_id>` : download from BeatSaver
+* `url=<link>` : download from URL
   
 ### Uploading Map
 To get started, upload the map using the input given on the top page. Alternatively, enter the map zip link or BeatSaver ID in the respective field to download the map.  
