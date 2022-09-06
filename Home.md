@@ -11,7 +11,7 @@ As this is a web-based application, you can visit the [github.io page](https://k
 Insert `?` at the end of URL and add following parameter, to add another parameter simply insert `&` after another.  
 * `id=<beatsaver_id>` : download from BeatSaver
 * `url=<link>` : download from URL
-* `hash=<link>` : download from map hash on BeatSaver
+* `hash=<map_hash>` : download from map hash on BeatSaver
   
 ### Uploading Map
 To get started, upload the map using the input given on the top page. Alternatively, enter the map zip link or BeatSaver ID in the respective field to download the map.  
