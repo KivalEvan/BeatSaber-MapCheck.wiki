@@ -1,5 +1,5 @@
 ## Insufficient Lighting Event
-Look for at least 10 lighting event within the map.
+Looks for at least 10 lighting event within the map.
 
 ## Unlit Bomb
 > **ScoreSaber Ranking Criteria**
