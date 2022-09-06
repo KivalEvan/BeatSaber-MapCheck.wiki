@@ -1,4 +1,3 @@
-# Beat Saber Map Check Wiki
 ## Introduction
 Beat Saber Map Check is a tool & statistic for Beat Saber beatmap as an extensive overview of the map and to identify mapping error. It is aimed to minimise error before modding & release.  
   
@@ -6,7 +5,7 @@ For more information regarding mapping, visit [BSMG Wiki Mapping](https://bsmg.w
 
 ## How To Use
 ### Launching The App
-As this is a web-based application, you can visit the [github.io page](https://kivalevan.github.io/BeatSaber-MapCheck/) OR download the source file and run `index.html` locally on any supported browser.  
+As this is a web-based application, you can visit the [github.io page](https://kivalevan.github.io/BeatSaber-MapCheck/).
 
 #### Option Parameter
 Insert `?` at the end of URL and add following parameter, to add another parameter simply insert `&` after another.  
@@ -76,37 +75,6 @@ Based on difficulty HJD and opinionated time value, uses HJD if it's lower than 
 #### Time Specific
 Based on manually set min and max time.  
 
-### Others
-#### Jump distance
-Jump distance check is calculated with the following equation:  
-High: `18 * (1/1.07)^x + 18`  
-Low: `-(18 / (x + 1)) + 18`  
-where x = NJS  
-  
 I'm open to feedback to change for more sensible equations.  
-
-## Stats
-im a statsman  
-### General
-NJS/Offset  
-HJD  
-JD  
-Reaction Time  
-Max Score  
-Effective BPM  
-Slider Speed  
-NPS  
-SPS  
-### Notes
-Note  
-Bomb  
-Note Placement  
-### Obstacles
-Interactive  
-Crouch  
-### Events
-Lighting  
-Chroma  
-Rotation  
   
 ![0-end remop](https://user-images.githubusercontent.com/5645391/108732464-8f877580-7568-11eb-84f4-278ce96a3f99.png)
