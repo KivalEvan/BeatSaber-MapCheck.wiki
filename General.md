@@ -1,4 +1,3 @@
-# General Check
 This is overall check for general map issues and accounting for all difficulties rather than individually.
 
 ## Audio Duration
