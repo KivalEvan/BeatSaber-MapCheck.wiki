@@ -12,13 +12,14 @@ As this is a web-based application, you can visit the [github.io page](https://k
 Insert `?` at the end of URL and add following parameter, to add another parameter simply insert `&` after another.  
 * `id=<beatsaver_id>` : download from BeatSaver
 * `url=<link>` : download from URL
+* `hash=<link>` : download from map hash on BeatSaver
   
 ### Uploading Map
 To get started, upload the map using the input given on the top page. Alternatively, enter the map zip link or BeatSaver ID in the respective field to download the map.  
   
 I recommend uploading the zip file from local as it is more reliable.  
-Do not upload the zip file to BeatSaver or anywhere public for the sole purpose to use this tool!  
-  
+**Do not upload the zip file to BeatSaver or anywhere public for the sole purpose to use this tool!**
+
 ### Using Tools
 Once the map is loaded, the tool is then available to be used which is located inside a collapsible menu. For a typical case scenario, the default settings work for most maps but it is recommended to change or enable any of the variables to fit the need.  
   
