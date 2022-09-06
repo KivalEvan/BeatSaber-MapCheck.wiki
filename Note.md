@@ -28,7 +28,7 @@ Simply put, look for a slider that has a considerably slow swing, higher min spe
 Look for any inline note that contains big rotation changes from the previous cut direction.  
 
 ## shrado Angle
-Requested by Shrado, look for this specific angle.
+Requested by shrado, look for this specific angle.
 
 Example:  
 ![Shrado Angle](https://user-images.githubusercontent.com/5645391/108734665-a5963580-756a-11eb-8ea4-8f72ffa36173.jpg)
