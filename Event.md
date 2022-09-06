@@ -1,4 +1,9 @@
-# Beat Saber Map Check Wiki
-## Event Check
-### Insufficient Lighting Event
-### Unlit Bomb
+## Insufficient Lighting Event
+Look for at least 10 lighting event within the map.
+
+## Unlit Bomb
+> **ScoreSaber Ranking Criteria**
+
+Checks for each bomb is adequately visible by lighting of the map.
+
+**Note:** Unreliable and recommended to check in-game to ensure bomb are adequately visible throughout the lifetime. 
