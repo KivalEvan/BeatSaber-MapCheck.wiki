@@ -23,7 +23,5 @@ I recommend uploading the zip file from local as it is more reliable.
 Once the map is loaded, the tool is then available to be used which is located inside a collapsible menu. For a typical case scenario, the default settings work for most maps but it is recommended to change or enable any of the variables to fit the need.
   
 To apply changes to update output, click on any of the apply changes buttons.
-
-I'm open to feedback to change for more sensible equations.
   
 ![0-end remop](https://user-images.githubusercontent.com/5645391/108732464-8f877580-7568-11eb-84f4-278ce96a3f99.png)
