@@ -17,6 +17,8 @@ Low: -(18 / (x + 1)) + 18
 where x = NJS
 ```
 
+I'm open to feedback to change for more sensible equations.
+
 ## Difficulty Label
 > **ScoreSaber Ranking Criteria**
 Checks for difficulty label character length (max of 30 characters).
