@@ -23,5 +23,14 @@ I recommend uploading the zip file from local as it is more reliable.
 Once the map is loaded, the tool is then available to be used which is located inside a collapsible menu. For a typical case scenario, the default settings work for most maps but it is recommended to change or enable any of the variables to fit the need.
   
 To apply changes to update output, click on any of the apply changes buttons.
+
+For more information regarding each category:
+* [Note](https://github.com/KivalEvan/BeatSaber-MapCheck/wiki/Note)
+* [Obstacle](https://github.com/KivalEvan/BeatSaber-MapCheck/wiki/Obstacle)
+* [Event](https://github.com/KivalEvan/BeatSaber-MapCheck/wiki/Event)
+* [Other](https://github.com/KivalEvan/BeatSaber-MapCheck/wiki/Other)
+* [General](https://github.com/KivalEvan/BeatSaber-MapCheck/wiki/General)
+  
+---
   
 ![0-end remop](https://user-images.githubusercontent.com/5645391/108732464-8f877580-7568-11eb-84f4-278ce96a3f99.png)
